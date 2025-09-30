@@ -1,0 +1,5 @@
+{
+  "name": "AI Background Remover",
+  "description": "A modern, minimalist tool for intelligently removing image backgrounds using AI. Upload an image to get a transparent background, then download or edit it further.",
+  "requestFramePermissions": []
+}
